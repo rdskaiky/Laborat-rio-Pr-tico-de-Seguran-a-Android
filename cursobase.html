@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Aula: Como PROTEGER um Android e montar um laboratório ético</title>
+  <style>
+    body { font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; line-height:1.6; margin:0; padding:2rem; background:#f6f8fb; color:#0b1220; }
+    header { background:#0f1724; color:#fff; padding:1.2rem; border-radius:8px; margin-bottom:1rem; }
+    h1 { margin:0; font-size:1.4rem; }
+    section { background:#fff; padding:1rem 1.2rem; border-radius:8px; box-shadow: 0 6px 20px rgba(11,18,32,0.06); margin-bottom:1rem; }
+    pre { background:#0b1220; color:#e6eef8; padding:0.8rem; border-radius:6px; overflow:auto; }
+    ul { margin-top:0.2rem; }
+    .note { background:#fff8d6; padding:0.6rem; border-left:4px solid #ffd24a; margin:0.6rem 0; border-radius:4px; }
+    footer { font-size:0.85rem; color:#475569; margin-top:1rem; text-align:center; }
+    .tag { display:inline-block; background:#eef2ff; color:#3730a3; padding:0.18rem 0.5rem; border-radius:999px; margin-right:0.3rem; font-size:0.8rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Aula: Como PROTEGER um Android e montar um laboratório ético</h1>
+    <div style="margin-top:0.4rem;">
+      <span class="tag">segurança</span><span class="tag">android</span><span class="tag">lab</span>
+    </div>
+  </header>
+
+  <section>
+    <h2>Aviso legal e objetivo</h2>
+    <p><strong>Importante:</strong> Este material é <em>educativo</em> e foca em defesa, diagnóstico e boas práticas. Não contém nem ensinará técnicas para invadir ou comprometer dispositivos alheios. Use somente em dispositivos que você possui ou para os quais tem permissão explícita por escrito.</p>
+  </section>
+
+  <section>
+    <h2>Sumário da aula</h2>
+    <ol>
+      <li>Conceitos de rede e IP (visão geral)</li>
+      <li>Boas práticas para proteger um dispositivo Android</li>
+      <li>Como montar um laboratório ético (ambiente controlado)</li>
+      <li>Exercícios educativos e métricas de avaliação</li>
+      <li>Recursos e referências</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>1. Conceitos de rede e IP — visão geral</h2>
+    <p>Um endereço IP identifica dispositivos em uma rede. Entender IP, portas e como dispositivos se comunicam é essencial para defender sistemas. Nesta aula veremos conceitos de forma abstrata, sem instruções de ataque.</p>
+    <ul>
+      <li><strong>IPv4 vs IPv6:</strong> formatos e quando aparecem.</li>
+      <li><strong>Rede local (LAN) vs Internet:</strong> isolamento e roteamento.</li>
+      <li><strong>Portas:</strong> serviços escutam em portas; fechar serviços desnecessários reduz risco.</li>
+    </ul>
+    <div class="note">Objetivo pedagógico: entender comunicação de rede para implementar controles de segurança (firewall, NAT, VPN).</div>
+  </section>
+
+  <section>
+    <h2>2. Boas práticas para proteger um Android</h2>
+    <p>Lista de recomendações práticas, destinadas a qualquer usuário e administradores.</p>
+    <ul>
+      <li><strong>Mantenha o sistema atualizado</strong> — instale atualizações de segurança do fabricante e do Google Play regularmente.</li>
+      <li><strong>Instale apenas apps confiáveis</strong> — prefira a Play Store ou lojas oficiais; verifique permissões solicitadas.</li>
+      <li><strong>Reveja permissões de apps</strong> — localização, microfone, câmera e SMS só quando estritamente necessário.</li>
+      <li><strong>Use bloqueio de tela forte</strong> — PIN, senha ou biometria; evite padrões simples.</li>
+      <li><strong>Ative criptografia e backup seguro</strong> — proteja dados em repouso e faça backups encriptados quando possível.</li>
+      <li><strong>Rede: evite Wi-Fi públicas sem VPN</strong> — use VPNs confiáveis para proteger tráfego em redes não confiáveis.</li>
+      <li><strong>Habilite Find My Device e proteção contra reset</strong> — recursos de fábrica ajudam a recuperar ou bloquear dispositivo perdido/roubado.</li>
+      <li><strong>Remova apps desnecessários e mantenha o mínimo de serviços de rede ativos</strong>.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>3. Montando um laboratório ético (apenas para testes autorizados)</h2>
+    <p>Montar um laboratório permite estudar comportamento de apps e redes sem violar a lei. Principais recomendações:</p>
+    <ul>
+      <li><strong>Ambiente isolado:</strong> use uma rede host-only ou VLAN separada para o lab; não exponha o laboratório à Internet pública.</li>
+      <li><strong>Use emuladores/AVDs ou dispositivos físicos que você possua</strong> — por exemplo, Android Emulator ou dispositivos dedicados de teste.</li>
+      <li><strong>Instale alvos intencionalmente vulneráveis</strong> apenas se fornecidos como imagens para testes (ex.: apps de treino projetados para aprendizado).</li>
+      <li><strong>Ferramentas de análise</strong> (apenas para inspeção/educação): scanners de superfície de app, plataformas de análise estática, ferramentas de monitoramento de tráfego — <em>sem explorar falhas</em>.</li>
+      <li><strong>Registre tudo:</strong> logs de rede, screenshots, snapshots das VMs — útil para estudar e reverter.</li>
+      <li><strong>Documente permissões e escopo do teste</strong> — tenha autorização por escrito, objetivo claro e limite temporal para a atividade.</li>
+    </ul>
+    <div class="note">Exemplo de arquitetura: host (VM de análise) ↔ rede isolada ↔ emulator/VM alvo (app vulnerável intencional).</div>
+  </section>
+
+  <section>
+    <h2>4. Exercícios educativos (sugestões)</h2>
+    <p>Exercícios focados em defesa e análise, sem instruções para explorar sistemas de terceiros:</p>
+    <ul>
+      <li>Inspecione as permissões de um app e documente quais são críticas.</li>
+      <li>Use uma ferramenta de análise estática para identificar componentes inseguros (bibliotecas desatualizadas) e proponha mitigação.</li>
+      <li>Configure logs de rede e crie regras para detectar comportamentos anômalos (ex.: tráfego inesperado a domínios desconhecidos).</li>
+      <li>Teste backups e processos de recuperação: restaure um dispositivo a partir de snapshot e verifique integridade.</li>
+      <li>Faça um checklist de hardening e verifique um dispositivo real contra esse checklist.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>5. Métricas e como validar aprendizado</h2>
+    <ul>
+      <li>Redução das permissões desnecessárias em X apps.</li>
+      <li>Tempo para detectar tráfego anômalo em logs (meta educacional).</li>
+      <li>Documentação clara de vulnerabilidades encontradas e propostas de correção.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>6. Recursos e referências</h2>
+    <ul>
+      <li>OWASP Mobile Top 10 — lista de riscos móveis a estudar (foco em defesa).</li>
+      <li>Documentação oficial do Android Security.</li>
+      <li>Plataformas educativas: TryHackMe, Hack The Box (use apenas labs autorizados).</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>copia não comedia.</p>
+    <p style="margin-top:0.6rem; font-size:0.85rem;">© RDS</p>
+  </footer>
+</body>
+</html>
